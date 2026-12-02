@@ -1,0 +1,6 @@
+{
+  "name": "SmartBite AI",
+  "description": "Intelligent full-stack AI-powered food ordering, live delivery tracking, multi-role operations, and automated software testing platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

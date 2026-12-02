@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --sb-ivory: #FAF7F2;
+    --sb-ivory-card: #FFFFFF;
+    --sb-charcoal: #141416;
+    --sb-burnt-orange: #EA580C;
+    --sb-coral: #FF5A36;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--sb-ivory);
+    color: var(--sb-charcoal);
+  }
+
+  .dark body {
+    background-color: var(--sb-charcoal);
+    color: var(--sb-ivory);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes voicePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.45;
+  }
+}
+
+.animate-voice-pulse {
+  animation: voicePulse 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
